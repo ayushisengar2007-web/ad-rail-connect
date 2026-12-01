@@ -1,0 +1,33 @@
+# Environment files and credentials (keep the safe template tracked)
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode, and test/tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# JavaScript dependencies (if a frontend is added later)
+node_modules/
+
+# Build and editor/OS files
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+.idea/
